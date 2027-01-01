@@ -32,6 +32,40 @@
 
 </details>
 
+
+<!-- CONTRIBUTION MATRIX -->
+
+<h3 align="center">⚡ CONTRIBUTION MATRIX</h3>
+
+<p align="center">
+  <i>Every commit leaves a trace. Every square tells a story.</i>
+</p>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/somnathdas29/somnathdas29/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/somnathdas29/somnathdas29/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/somnathdas29/somnathdas29/output/github-contribution-grid-snake.svg"
+      width="100%"
+    />
+  </picture>
+</p>
+
+<p align="center">
+  <sub>🟩 Powered by consistency · Updated daily</sub>
+</p>
+
+<!-- END CONTRIBUTION MATRIX -->
+
+
 #### Open tabs
 
 - `TAB 01` **[CodeMaShin-s01](https://github.com/somnathdas29/CodeMaShin-s01)**  
