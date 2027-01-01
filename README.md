@@ -1,3 +1,5 @@
+
+
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
@@ -8,7 +10,18 @@
 <p align="center"><b>Somnath Das</b> · Here for building something different and unique.</p>
 <p align="center"><a href="mailto:somnathdas0406@gmail.com"><img src="./assets/links/email.svg" alt="somnathdas0406@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/somnath-das-6b04a0254/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://www.instagram.com/not_sommm_"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://discord.gg/lordd_som10"><img src="./assets/links/discord.svg" alt="Discord" height="28"></a></p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-00FF99?style=for-the-badge&logo=statuspage&logoColor=black" />
+  <img src="https://img.shields.io/badge/BUILDING-SOMETHING-00FFFF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/COFFEE-REQUIRED-FF9900?style=for-the-badge" />
+</p>
+
 **In focus.** Nothing just an ordinary kid with extraordinary interest in development.
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,react,nodejs,mongodb,postgres,solidity,git,github&perline=6" />
+</p>
+
 
 #### Signal
 
@@ -64,6 +77,12 @@
 </p>
 
 <!-- END CONTRIBUTION MATRIX -->
+
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=500&lines=Currently+in+the+coding+zone...;Debugging+life.exe;Compiling+dreams..." />
+</p>
+
 
 
 #### Open tabs
