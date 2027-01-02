@@ -1,0 +1,78 @@
+
+name: Update Film Slate Date
+
+on:
+  schedule:
+    - cron: "5 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-date:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update date in film slate SVGs
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+
+          today = datetime.now(
+              ZoneInfo("Asia/Kolkata")
+          ).strftime("%Y.%m.%d")
+
+          files = [
+              "assets/adhd-end-dark.svg",
+              "assets/adhd-end-light.svg"
+          ]
+
+          for filename in files:
+              path = Path(filename)
+
+              if not path.exists():
+                  raise FileNotFoundError(filename)
+
+              svg = path.read_text(encoding="utf-8")
+
+              pattern = (
+                  r'(<text x="156" y="234"[^>]*>)'
+                  r'[^<]*'
+                  r'(</text>)'
+              )
+
+              updated, count = re.subn(
+                  pattern,
+                  lambda m: m.group(1) + today + m.group(2),
+                  svg,
+                  count=1
+              )
+
+              if count != 1:
+                  raise RuntimeError(
+                      f"Could not find date field in {filename}"
+                  )
+
+              path.write_text(updated, encoding="utf-8")
+              print(f"Updated {filename} to {today}")
+
+          PY
+
+      - name: Commit updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add assets/adhd-end-dark.svg assets/adhd-end-light.svg
+
+          git diff --cached --quiet || (
+            git commit -m "Update film slate date"
+            git push
+          )
